@@ -1,0 +1,13 @@
+data/full/
+data/sample/
+results_sample/
+*.sqlite
+*.sqlite-journal
+*.duckdb
+*.parquet
+__pycache__/
+.pytest_cache/
+
+!data/sample_pitches.csv
+!data/sample_player_bio.csv
+!results/**

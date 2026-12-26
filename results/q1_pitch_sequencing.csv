@@ -1,0 +1,13 @@
+﻿prev_pitch_group,curr_pitch_group,n_transitions,whiff_pct,avg_velo_gap_mph,avg_rel_manhattan_ft,run_value_per_100
+Fastball,Fastball,166634,20.4024,0.1173,0.1962,0.3441
+Fastball,Breaking,82885,29.6676,-10.1714,0.3009,-0.4154
+Breaking,Fastball,80087,18.4132,10.6347,0.3115,-0.2061
+Breaking,Breaking,59776,33.9687,0.099,0.2072,0.349
+Fastball,Offspeed,42846,28.5856,-7.2952,0.2896,-0.3777
+Offspeed,Fastball,37975,17.9256,7.6517,0.2983,-0.5003
+Offspeed,Offspeed,23523,32.9814,0.0797,0.1527,0.2613
+Breaking,Offspeed,20907,33.6742,3.4224,0.3025,0.1843
+Offspeed,Breaking,14790,30.6395,-2.7452,0.3053,-0.0149
+Other,Other,419,5.7778,0.7506,0.4247,-2.6979
+Offspeed,Other,118,7.2727,17.6356,0.9269,-4.7449
+Other,Offspeed,101,3.9216,-17.3881,0.8195,-9.2911
